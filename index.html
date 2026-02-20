@@ -1,0 +1,42 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tic Tac Toe — Stylish</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app animate-in">
+    <h1 class="title">Tic‑Tac‑Toe</h1>
+
+    <section class="info">
+      <div class="scoreboard">
+        <div class="player">Player X: <span id="scoreX">0</span></div>
+        <div class="player">Player O: <span id="scoreO">0</span></div>
+      </div>
+
+      <div class="controls">
+        <div id="status" class="status">X's turn</div>
+        <button id="restart" class="btn">Restart</button>
+        <button id="resetScores" class="btn small">Reset Scores</button>
+      </div>
+    </section>
+
+    <section class="board-wrap">
+      <div id="board" class="board" role="grid" aria-label="Tic tac toe board"></div>
+    </section>
+
+    <footer class="credits">Tap a square to play. Trendy, responsive, and touch-friendly.</footer>
+  </main>
+
+  <!-- Result screen overlay -->
+  <div id="resultScreen" class="result-screen hidden">
+    <div class="result-box animate-pop">
+      <h2 id="resultMessage"></h2>
+      <button id="newGame" class="btn">New Game</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
